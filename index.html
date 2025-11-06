@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Corolla Altis | Features, Specs & Gallery</title>
+  <meta name="description" content="Explore ModelName compact SUV features, interior, performance, safety, and gallery. Optimized for SEO and fast loading.">
+  <link rel="canonical" href="https://example.com/">
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Corolla Altis | Features & Specs">
+  <meta property="og:description" content="Discover a stylish and efficient compact SUV designed for comfort, safety, and performance.">
+  <meta property="og:image" content="assets/hero.webp">
+
+  <!-- Schema Markup -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "ModelName Compact SUV",
+    "image": "https://example.com/assets/hero.webp",
+    "description": "A compact SUV with excellent efficiency, comfort, and modern technology.",
+    "brand": {"@type":"Brand","name":"ModelBrand"}
+  }
+  </script>
+</head>
+<body>
+
+<header>
+  <div class="container nav-wrapper">
+    <div class="brand">Corolla Altis</div>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#specs">Specs</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="text-content">
+  </div>
+  <div class="hero-image-wrapper">
+    <img 
+      src="images/corolla_main.webp" 
+      alt="Corolla Altis" 
+      class="hero-image"
+      width="1920"
+      height="800">
+  </div>
+</section>
+
+<section id="features" class="container section">
+  <h2>Key Features</h2>
+  <div class="features-grid">
+    <div class="feature-card"><h3>Fuel Efficient</h3><p>Engineered to go farther with less fuel.</p></div>
+    <div class="feature-card"><h3>Advanced Safety</h3><p>Equipped with modern driver-assist technology.</p></div>
+    <div class="feature-card"><h3>Spacious Interior</h3><p>Comfortably seats five with adjustable cargo space.</p></div>
+  </div>
+</section>
+
+<section id="specs" class="container section">
+  <h2>Specifications</h2>
+  <table class="spec-table">
+    <tr><th>Engine</th><td>1.8L or Hybrid</td></tr>
+    <tr><th>Power</th><td>140 hp</td></tr>
+    <tr><th>Fuel Efficiency</th><td>Up to 18 km/L</td></tr>
+    <tr><th>Seating Capacity</th><td>5 persons</td></tr>
+  </table>
+</section>
+
+<section id="gallery" class="container section">
+  <h2>Gallery</h2>
+  <div class="gallery-grid">
+    <img src="images/corolla_intieror.webp" alt="Interior view" loading="lazy" width="400" height="300">
+    <img src="images/corolla_cargo.webp" alt="Rear cargo space" loading="lazy" width="400" height="300">
+    <img src="images/corolla_frontview.webp" alt="Front view" loading="lazy" width="400" height="300">
+    <img src="images/corolla_sideview.webp" alt="Side view" loading="lazy" width="400" height="300">
+  </div>
+</section>
+
+<section id="contact" class="container section">
+  <h2>Find a Dealer</h2>
+  <form class="search-form">
+    <input type="text" placeholder="Enter your city" aria-label="Search dealer by city">
+    <button class="btn" type="submit">Search</button>
+  </form>
+</section>
+
+<footer>
+  <div class="container">
+    <p>&copy; <span id="year"></span> ModelBrand. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
